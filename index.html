@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            display: flex;
+            justify-content: center;
+            margin-top: 60px;
+        }
+
+        .container {
+            background: white;
+            width: 70%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .box {
+            background: #fcf760; 
+            border: 1px solid #fcf760;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        .box p {
+            color: red; 
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Tombol link */
+        a {
+            display: inline-block;
+            background: #51abc4; 
+            color: white;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            transition: 0.25s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        a:hover {
+            background: #51abc4;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="box">
+            <p>
+                Paragrap ini akan ditampilkan dengan pengaturan gaya menggunakan CSS.
+                Paragrap merupakan salah satu dari elemen berjenis block yang akan tampil
+                di browser memenuhi area dari ujung kiri sampai kanan layar. Elemen block
+                lainnya adalah heading.
+            </p>
+        </div>
+
+        <a href="https://www.google.com/?hl=id">Mengarahkan ke GOOGLE</a>
+
+    </div>
+
+</body>
+</html>
